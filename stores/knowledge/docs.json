@@ -1,0 +1,163 @@
+[
+ {
+  "page_content": "# Bear market\n\nA bear market is a period of falling prices, commonly defined as a decline of 20 percent or more from a recent high, usually with pessimism and weak investor confidence.\n\nBear markets are often shorter but sharper than bull markets.",
+  "metadata": {
+   "source": "bear_market.md",
+   "chunk": 0
+  }
+ },
+ {
+  "page_content": "# Beta\n\nBeta measures how much a stock tends to move relative to the overall market. A beta of 1 moves with the market, above 1 amplifies market moves, and below 1 is more defensive.\n\nBeta is estimated from historical returns, so it can change over time.",
+  "metadata": {
+   "source": "beta.md",
+   "chunk": 0
+  }
+ },
+ {
+  "page_content": "# Bollinger Bands\n\nBollinger Bands are a volatility envelope made of a 20-day simple moving average with upper and lower bands two standard deviations away. The bands widen when volatility rises and narrow when it falls.\n\nPrice touching the upper band shows strength rather than an automatic sell signal, and a tight squeeze often comes before a large move.",
+  "metadata": {
+   "source": "bollinger_bands.md",
+   "chunk": 0
+  }
+ },
+ {
+  "page_content": "# Bull market\n\nA bull market is a period of rising prices, commonly defined as a gain of 20 percent or more from a recent low, together with optimism and strong investor confidence.\n\nBull markets usually last longer than bear markets.",
+  "metadata": {
+   "source": "bull_market.md",
+   "chunk": 0
+  }
+ },
+ {
+  "page_content": "# Candlestick charts\n\nCandlestick charts show the open, high, low and close of each period, with a body between open and close and wicks reaching to the high and low. A green or hollow body means the close was above the open.\n\nPatterns such as the doji, hammer and engulfing candle are used to read short-term sentiment.",
+  "metadata": {
+   "source": "candlesticks.md",
+   "chunk": 0
+  }
+ },
+ {
+  "page_content": "# Diversification\n\nDiversification is spreading money across many assets, sectors and regions so that a loss in one holding has a limited effect on the whole portfolio. It reduces company-specific risk but cannot remove market-wide risk.\n\nIndex funds are a simple way to get broad diversification at low cost.",
+  "metadata": {
+   "source": "diversification.md",
+   "chunk": 0
+  }
+ },
+ {
+  "page_content": "# Dividend yield\n\nDividend yield is the annual dividend per share divided by the share price, expressed as a percentage. It shows how much cash income a stock pays relative to its price.\n\nA very high yield can be a warning sign that the market expects the dividend to be cut.",
+  "metadata": {
+   "source": "dividend_yield.md",
+   "chunk": 0
+  }
+ },
+ {
+  "page_content": "# Dollar cost averaging\n\nDollar cost averaging is investing a fixed amount of money at regular intervals regardless of the price. You automatically buy more shares when prices are low and fewer when they are high.\n\nIt reduces the risk of investing a lump sum at a bad moment and builds a disciplined habit.",
+  "metadata": {
+   "source": "dollar_cost_averaging.md",
+   "chunk": 0
+  }
+ },
+ {
+  "page_content": "# Drawdown and max drawdown\n\nA drawdown is the percentage decline of an asset from its previous peak to a later trough. The max drawdown is the largest such decline over a period and shows the worst loss an investor who bought at the top would have suffered.\n\nRecovering from a drawdown needs a larger gain than the loss: a 50 percent drop requires a 100 percent rise to get back to the peak.",
+  "metadata": {
+   "source": "drawdown.md",
+   "chunk": 0
+  }
+ },
+ {
+  "page_content": "# Exponential moving average (EMA)\n\nAn exponential moving average is a moving average that gives more weight to recent prices, so it reacts faster to new information than a simple moving average. Its smoothing factor is 2 divided by the span plus one.\n\nEMAs are the building blocks of MACD and are popular with short-term traders who want quicker signals, at the cost of more false signals.",
+  "metadata": {
+   "source": "ema.md",
+   "chunk": 0
+  }
+ },
+ {
+  "page_content": "# MACD\n\nMACD (Moving Average Convergence Divergence) is a trend-following momentum indicator equal to the 12-day EMA minus the 26-day EMA of the price. A 9-day EMA of the MACD line is called the signal line, and the difference between them is the histogram.",
+  "metadata": {
+   "source": "macd.md",
+   "chunk": 0
+  }
+ },
+ {
+  "page_content": "line, and the difference between them is the histogram.\n\nWhen MACD crosses above its signal line the momentum is considered bullish; a cross below is bearish. A growing histogram shows strengthening momentum, a shrinking one shows it fading.",
+  "metadata": {
+   "source": "macd.md",
+   "chunk": 1
+  }
+ },
+ {
+  "page_content": "# Market capitalization\n\nMarket capitalization is the total value of a company's shares, equal to the share price multiplied by the number of shares outstanding. Companies are grouped as large cap, mid cap and small cap by this size.\n\nSmaller companies often grow faster but are usually more volatile than large caps.",
+  "metadata": {
+   "source": "market_cap.md",
+   "chunk": 0
+  }
+ },
+ {
+  "page_content": "# Price to earnings ratio (P/E)\n\nThe P/E ratio is the share price divided by earnings per share, showing how much investors pay for each unit of profit. A high P/E can mean the market expects strong growth, while a low P/E can signal value or problems with the business.\n\nP/E ratios are most useful when comparing companies in the same industry, and they are meaningless when earnings are negative.",
+  "metadata": {
+   "source": "pe_ratio.md",
+   "chunk": 0
+  }
+ },
+ {
+  "page_content": "# Position sizing\n\nPosition sizing is deciding how much money to put into a single trade based on your account size and the distance to your stop loss. A common rule is to risk a fixed small percentage of capital per trade.\n\nCorrect position sizing keeps one losing trade from seriously damaging the portfolio.",
+  "metadata": {
+   "source": "position_sizing.md",
+   "chunk": 0
+  }
+ },
+ {
+  "page_content": "# Risk management\n\nRisk management is the practice of limiting how much you can lose, using tools such as position sizing, stop losses and diversification. Its goal is to survive bad periods so you can benefit from good ones.\n\nMany traders risk only one or two percent of their capital on a single trade.",
+  "metadata": {
+   "source": "risk_management.md",
+   "chunk": 0
+  }
+ },
+ {
+  "page_content": "# Relative Strength Index (RSI)\n\nThe RSI is a momentum oscillator that measures the speed and size of recent price changes on a scale from 0 to 100. A reading above 70 is usually considered overbought and a reading below 30 oversold. The standard lookback period is 14 days and the average gains and losses are smoothed with Wilder's method.",
+  "metadata": {
+   "source": "rsi.md",
+   "chunk": 0
+  }
+ },
+ {
+  "page_content": "gains and losses are smoothed with Wilder's method.\n\nTraders watch for divergences, where price makes a new high but RSI does not, as an early warning that momentum is fading. In strong trends RSI can stay overbought or oversold for a long time, so it works best together with trend tools.",
+  "metadata": {
+   "source": "rsi.md",
+   "chunk": 1
+  }
+ },
+ {
+  "page_content": "# Simple moving average (SMA)\n\nA simple moving average is the arithmetic mean of the closing prices over the last N periods, such as 20, 50 or 200 days. It smooths out daily noise so the underlying trend is easier to see.\n\nPrice trading above a rising moving average suggests an uptrend. The 50-day crossing above the 200-day is called a golden cross, and crossing below is a death cross.",
+  "metadata": {
+   "source": "sma.md",
+   "chunk": 0
+  }
+ },
+ {
+  "page_content": "# Stop loss\n\nA stop loss is an order that automatically sells a position when the price falls to a chosen level, limiting the loss on a trade. A trailing stop moves up with the price to protect profits.\n\nStops placed too tight get triggered by normal noise, so many traders set them using volatility or support levels.",
+  "metadata": {
+   "source": "stop_loss.md",
+   "chunk": 0
+  }
+ },
+ {
+  "page_content": "# Support and resistance\n\nSupport and resistance are price levels where buying or selling pressure has repeatedly stopped a move. Support is a floor where demand tends to appear, and resistance is a ceiling where supply tends to appear.\n\nWhen a resistance level is broken it often becomes the new support, a concept known as role reversal.",
+  "metadata": {
+   "source": "support_resistance.md",
+   "chunk": 0
+  }
+ },
+ {
+  "page_content": "# Volatility\n\nVolatility measures how much a price fluctuates, usually as the standard deviation of daily returns scaled to a yearly figure by multiplying by the square root of 252 trading days. Higher volatility means larger price swings and more uncertainty.",
+  "metadata": {
+   "source": "volatility.md",
+   "chunk": 0
+  }
+ },
+ {
+  "page_content": "means larger price swings and more uncertainty.\n\nVolatility is not the same as risk of permanent loss, but it affects position sizing, option prices and how stressful an investment is to hold.",
+  "metadata": {
+   "source": "volatility.md",
+   "chunk": 1
+  }
+ }
+]
